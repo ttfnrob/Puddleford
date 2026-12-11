@@ -1,0 +1,28 @@
+{
+  "guid": "e92b9dac-50de-4645-b8cd-440920ec7000",
+  "title": "A Very Merry Chrismouse - A Puddleford Tale",
+  "pub_date": "Fri, 11 Dec 2026 04:55:00 GMT",
+  "season": "2",
+  "speaking": [
+    {
+      "name": "Chris",
+      "words": 181
+    },
+    {
+      "name": "Squeak",
+      "words": 157
+    },
+    {
+      "name": "Christmas fairy",
+      "words": 91
+    },
+    {
+      "name": "Friendly Nutcracker",
+      "words": 54
+    },
+    {
+      "name": "Father Christmas",
+      "words": 36
+    }
+  ]
+}
