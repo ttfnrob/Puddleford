@@ -1,5 +1,23 @@
 [
   {
+    "guid": "e92b9dac-50de-4645-b8cd-440920ec7000",
+    "slug": "a0648c379317",
+    "title": "A Very Merry Chrismouse",
+    "thumbnail": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45010575/45010575-1775770179289-419dd343d5beb.jpg",
+    "link": "https://podcasters.spotify.com/pod/show/robert-simpson/episodes/A-Very-Merry-Chrismouse---A-Puddleford-Tale-e3tlu0a",
+    "pubDate": "Fri, 11 Dec 2026 04:55:00 GMT",
+    "month": 12,
+    "day": 11,
+    "season": "2",
+    "duration": "00:32:14",
+    "totalWords": 519,
+    "numSpeakers": 5,
+    "topSpeaker": "Chris",
+    "era": "Unclassified",
+    "eraGroup": "Unclassified",
+    "narrator": "David"
+  },
+  {
     "guid": "22eb7875-c53f-453f-9206-44a20fdd13b8",
     "slug": "30e91eaeec59",
     "title": "Puddlehinge - A Puddleford Tale from 500 BC",
